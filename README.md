@@ -4,7 +4,7 @@ Contador de FPS e captura de tela portátil para Windows 10 e 11 (x64), escrito 
 
 ## Como usar
 
-Baixe [SimpleFPS-2.1.2.zip](https://github.com/rocket2-blip/SimpleFPS/releases/download/v2.1.2/SimpleFPS-2.1.2.zip) na seção Releases, extraia a pasta e abra `SimpleFPS.exe`. Escolha a cor e a posição do contador, a pasta de destino e o formato das capturas. Clique em **Salvar e minimizar**.
+Baixe [SimpleFPS-2.1.2.zip](https://raw.githubusercontent.com/rocket2-blip/SimpleFPS/v2.1.2/downloads/SimpleFPS-2.1.2.zip), extraia a pasta e abra `SimpleFPS.exe`. Escolha a cor e a posição do contador, a pasta de destino e o formato das capturas. Clique em **Salvar e minimizar**.
 
 | Atalho padrão | Ação |
 | --- | --- |
