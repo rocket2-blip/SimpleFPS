@@ -1,0 +1,73 @@
+SimpleFPS 2.1.2 • Windows 10 atualizado ou 11, x64, .NET Framework 4.8
+
+Feche a versão anterior pelo ícone perto do relógio. Extraia o ZIP e abra
+SimpleFPS.exe. O executável é independente dos arquivos de código e não tem
+assinatura digital. O Windows pode exibir um aviso de fornecedor desconhecido.
+
+Ajuste o contador na prévia. O 144 é só uma amostra. Os tamanhos indicam
+a altura dos dígitos, sem o contorno. Selecione uma pasta pelo botão de
+reticências ou digite um caminho completo em uma unidade do computador.
+PNG preserva detalhes, JPG reduz o espaço usado e BMP gera arquivos maiores.
+
+Clique no campo de cada atalho e pressione F1 a F11 ou Ctrl/Alt com uma
+letra ou número. Pode incluir Shift. F12 é reservada pelo Windows. Evite
+atalhos comuns de outros aplicativos. Clique em Salvar e minimizar.
+As preferências ficam em %LOCALAPPDATA%\SimpleFPS\opcoes.txt.
+Um clique duplo no ícone perto do relógio reabre o painel. O botão direito
+mostra Configurações, Diagnóstico de FPS e Sair. Durante a configuração, a medição e os atalhos
+ficam pausados. O X descarta as edições e volta à bandeja.
+
+F9 mostra ou oculta o contador e pausa a medição quando oculto.
+F10 captura por padrão a região da janela ativa no monitor atual. Qualquer
+aviso ou outra janela sobre essa região pode aparecer na imagem. Se o foco
+mudar durante a captura, o app pode descartar o print. Desmarque a opção de
+recorte para salvar o monitor inteiro. F10 também funciona fora dos jogos.
+Aguarde a gravação antes da próxima captura. O app não envia as imagens.
+Escolha uma pasta privada se houver dados sensíveis na tela.
+
+O Windows pode exigir privilégios para iniciar a sessão de eventos ETW.
+Se negar acesso, os prints continuam disponíveis. Para testar o FPS, saia
+pelo ícone da bandeja e use Executar como administrador se confiar no app.
+
+Use um jogo DirectX em janela ou janela sem bordas. Dois traços indicam
+espera ou falta de dados. A leitura a cada 250 ms conta as apresentações
+bem-sucedidas da superfície mais ativa em um segundo, com atraso de cerca
+de 250 ms. Descartes, geração de quadros e perda de eventos podem causar
+diferenças em relação ao monitor. Vulkan e OpenGL sem DXGI não são cobertos.
+Tela cheia exclusiva e conteúdo protegido podem impedir o contador ou a captura.
+
+Para recompilar na pasta extraída, pelo Prompt de Comando do Windows
+%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe /codepage:65001 /target:winexe /win32icon:SimpleFPS.ico /platform:x64 /optimize+ /r:System.Drawing.dll /r:System.Windows.Forms.dll SimpleFPS.cs Painel.cs
+
+O aviso mostra só o nome do arquivo por padrão, durante quatro segundos
+no canto superior direito do monitor capturado.
+
+Desmarque “Ocultar a pasta no aviso de captura” para ver o caminho completo.
+Prefira um diretório local privado fora de pastas sincronizadas. Unidades
+de rede, links e redirecionamentos detectados na pasta podem ser bloqueados.
+O Windows e outros programas podem sincronizar arquivos independentemente
+do SimpleFPS. As subpastas podem revelar os nomes dos aplicativos usados.
+
+Por padrão, cada print vai para uma subpasta com o nome do processo ativo
+sem .exe. Se não for possível identificá-lo, a pasta será Outros. Caminhos
+muito longos ou subpastas com redirecionamento usam a pasta principal.
+Desmarque “Criar subpasta por jogo ou aplicativo” para salvar tudo junto.
+
+Em janelas que ocupam quase toda a tela, o contador fica dentro da área
+do jogo. Para investigar falhas, tire um print pelo SimpleFPS no jogo e
+consulte Diagnóstico de FPS na bandeja antes de tirar outra captura.
+
+O SimpleFPS reposiciona somente o contador. Em jogos com FPS detectado,
+o canto acompanha a área visível da janela no monitor ativo. O modo de
+exibição, a resolução e as bordas do jogo permanecem sob controle do jogo.
+Tela cheia exclusiva pode impedir que o Windows componha o contador.
+
+Detecção de jogos
+O filtro considera o processo da janela em foco, área mínima de 320 × 200
+e três leituras consecutivas de pelo menos 8 FPS. Depois de reconhecer o
+jogo, continua mostrando quedas abaixo desse valor. Navegadores e outros
+aplicativos comuns são filtrados pelo nome do processo. Se faltar o contador,
+desmarque “Exibir FPS só em jogos detectados” para testar a leitura sem filtro.
+O filtro controla a exibição. Os provedores ETW do Windows têm alcance de
+sistema. O contador descarta eventos fora do processo selecionado. O app
+não grava histórico de FPS ou janelas em disco nem envia telemetria.
